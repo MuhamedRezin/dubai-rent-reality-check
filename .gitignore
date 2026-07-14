@@ -1,0 +1,24 @@
+# Data — the raw Kaggle/Bayut dataset is NOT redistributed here (licensing);
+# the README documents how to download it into data/raw/. Processed artefacts
+# are regenerable from raw, so they stay out of git too.
+data/raw/*.csv
+data/raw/*.zip
+data/processed/
+!data/processed/.gitkeep
+*.duckdb
+*.duckdb.wal
+
+# Kaggle credentials — never commit
+.env
+kaggle.json
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

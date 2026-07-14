@@ -1,0 +1,120 @@
+community_id,community_name_clean,emirate,area_tier
+1,Al Awir,Dubai,outer
+2,Al Badaa,Dubai,mid
+3,Al Barari,Dubai,prime
+4,Al Barsha,Dubai,mid
+5,Al Furjan,Dubai,mid
+6,Al Garhoud,Dubai,outer
+7,Al Hebiah 2,Dubai,mid
+8,Al Hudaiba,Dubai,mid
+9,Al Jaddaf,Dubai,mid
+10,Al Jafiliya,Dubai,mid
+11,Al Karama,Dubai,outer
+12,Al Khawaneej,Dubai,mid
+13,Al Lisaili,Dubai,outer
+14,Al Mamzar,Dubai,mid
+15,Al Manara,Dubai,mid
+16,Al Mizhar,Dubai,outer
+17,Al Nahda (Dubai),Dubai,outer
+18,Al Quoz,Dubai,outer
+19,Al Qusais,Dubai,outer
+20,Al Safa,Dubai,prime
+21,Al Satwa,Dubai,outer
+22,Al Sufouh,Dubai,prime
+23,Al Twar,Dubai,outer
+24,Al Warqaa,Dubai,outer
+25,Al Warsan,Dubai,outer
+26,Al Wasl,Dubai,prime
+27,Arabian Ranches,Dubai,mid
+28,Arabian Ranches 2,Dubai,mid
+29,Arabian Ranches 3,Dubai,mid
+30,Arjan,Dubai,mid
+31,Barsha Heights (Tecom),Dubai,mid
+32,Bluewaters Island,Dubai,prime
+33,Bukadra,Dubai,mid
+34,Bur Dubai,Dubai,outer
+35,Business Bay,Dubai,prime
+36,City of Arabia,Dubai,mid
+37,Culture Village,Dubai,mid
+38,DAMAC Hills,Dubai,mid
+39,DAMAC Hills 2 (Akoya by DAMAC),Dubai,outer
+40,DIFC,Dubai,prime
+41,Deira,Dubai,outer
+42,Discovery Gardens,Dubai,outer
+43,Downtown Dubai,Dubai,prime
+44,Dubai Creek Harbour,Dubai,prime
+45,Dubai Festival City,Dubai,mid
+46,Dubai Harbour,Dubai,prime
+47,Dubai Hills Estate,Dubai,prime
+48,Dubai Industrial City,Dubai,outer
+49,Dubai Internet City,Dubai,mid
+50,Dubai Investment Park (DIP),Dubai,outer
+51,Dubai Marina,Dubai,prime
+52,Dubai Maritime City,Dubai,mid
+53,Dubai Media City,Dubai,mid
+54,Dubai Production City (IMPZ),Dubai,outer
+55,Dubai Residence Complex,Dubai,outer
+56,Dubai Science Park,Dubai,mid
+57,Dubai Silicon Oasis (DSO),Dubai,mid
+58,Dubai South,Dubai,outer
+59,Dubai Sports City,Dubai,mid
+60,Dubai Studio City,Dubai,mid
+61,Dubai Waterfront,Dubai,outer
+62,Dubailand,Dubai,mid
+63,Emirates Hills,Dubai,prime
+64,Expo City,Dubai,mid
+65,Falcon City of Wonders,Dubai,outer
+66,Green Community,Dubai,mid
+67,Hadaeq Sheikh Mohammed Bin Rashid,Dubai,mid
+68,International City,Dubai,outer
+69,Jebel Ali,Dubai,outer
+70,Jumeirah,Dubai,prime
+71,Jumeirah Beach Residence (JBR),Dubai,prime
+72,Jumeirah Golf Estates,Dubai,prime
+73,Jumeirah Heights,Dubai,mid
+74,Jumeirah Islands,Dubai,prime
+75,Jumeirah Lake Towers (JLT),Dubai,mid
+76,Jumeirah Park,Dubai,prime
+77,Jumeirah Village Circle (JVC),Dubai,mid
+78,Jumeirah Village Triangle (JVT),Dubai,mid
+79,Living Legends,Dubai,mid
+80,Liwan,Dubai,outer
+81,Liwan 2,Dubai,outer
+82,Majan,Dubai,mid
+83,Meydan City,Dubai,mid
+84,Mirdif,Dubai,mid
+85,Mohammed Bin Rashid City,Dubai,mid
+86,Motor City,Dubai,mid
+87,Mudon,Dubai,mid
+88,Muhaisnah,Dubai,outer
+89,Nad Al Hamar,Dubai,mid
+90,Nad Al Sheba,Dubai,mid
+91,Oud Al Muteena,Dubai,outer
+92,Palm Jumeirah,Dubai,prime
+93,Pearl Jumeirah,Dubai,prime
+94,Ras Al Khor,Dubai,outer
+95,Reem,Dubai,mid
+96,Remraam,Dubai,outer
+97,Serena,Dubai,mid
+98,Sheikh Zayed Road,Dubai,prime
+99,Sobha Hartland,Dubai,prime
+100,The Gardens,Dubai,outer
+101,The Greens,Dubai,mid
+102,The Hills,Dubai,mid
+103,The Lakes,Dubai,mid
+104,The Meadows,Dubai,prime
+105,The Springs,Dubai,mid
+106,The Sustainable City,Dubai,mid
+107,The Valley,Dubai,outer
+108,The Views,Dubai,mid
+109,The Villa,Dubai,mid
+110,Tilal Al Ghaf,Dubai,mid
+111,Town Square,Dubai,mid
+112,Umm Al Sheif,Dubai,prime
+113,Umm Ramool,Dubai,outer
+114,Umm Suqeim,Dubai,prime
+115,Wadi Al Safa 2,Dubai,mid
+116,Wadi Al Shabak,Dubai,outer
+117,Wasl Gate,Dubai,outer
+118,World Trade Centre,Dubai,outer
+119,Za'abeel,Dubai,prime
